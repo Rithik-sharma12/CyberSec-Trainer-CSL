@@ -1,0 +1,6 @@
+{
+  "name": "Attack Chain Telemetry Correlator & Story Predictor",
+  "description": "Local cybersecurity lab SOC dashboard that correlates access, auth, and Suricata logs into attack chains with Markov next-move prediction and incident storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

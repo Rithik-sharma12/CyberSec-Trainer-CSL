@@ -1,0 +1,21 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="f" x1="4" y1="2" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090c14"/>
+    </linearGradient>
+    <linearGradient id="s" x1="9" y1="29" x2="31" y2="11" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="48%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+  </defs>
+  <polygon points="12,2.5 28,2.5 37.5,12 37.5,28 28,37.5 12,37.5 2.5,28 2.5,12" fill="url(#f)" stroke="#93c5fd" stroke-opacity="0.55" stroke-width="1.4"/>
+  <path d="M27.5 26.5 L16 29.2 L10.2 20 L16 10.8 L27 13" stroke="url(#s)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24.5 9.8 L29.2 13.2 L24.2 15.8" stroke="#7dd3fc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="16" cy="29.2" r="2.3" fill="#090d16" stroke="#fb923c" stroke-width="1.8"/>
+  <circle cx="10.2" cy="20" r="2.3" fill="#090d16" stroke="#3b82f6" stroke-width="1.8"/>
+  <circle cx="16" cy="10.8" r="2.3" fill="#090d16" stroke="#38bdf8" stroke-width="1.8"/>
+  <circle cx="27.5" cy="26.5" r="1.9" fill="#fbbf24"/>
+</svg>
